@@ -75,3 +75,19 @@ Append-only record of what was added, edited, corrected, reviewed, deleted or pu
 | 2026-10-26 | Reviewed | Report (unpublished): independent second check | 99acbf20a63c | NEEDS ATTENTION; sources 49/49 confirmed | 3f77fa1cee6f80d0 |
 | 2026-10-26 | Reviewed | Report (unpublished): independent second check | c518bc23c682 | ON HOLD; sources 321/321 confirmed | 3527b3b5cb5073bb |
 | 2026-10-26 | Reviewed | Report (unpublished): independent second check | e498adfe9040 | NEEDS ATTENTION; sources 64/64 confirmed | b91f76a82973f05e |
+| 2026-11-03 | Reviewed | Report (unpublished): independent second check | 3176c03e9c46 | NEEDS ATTENTION; sources 146/148 confirmed | 96ab29aabea5adee |
+| 2026-11-03 | Reviewed | Report (unpublished): independent second check | 64111c9b6541 | NEEDS ATTENTION; sources 51/51 confirmed | c5af8cd39adcfecf |
+| 2026-11-05 | Reviewed | Report (unpublished): independent second check | 09fc1ad50f8c | NEEDS ATTENTION; sources 30/30 confirmed | 994a1bb525f1f690 |
+| 2026-11-05 | Reviewed | Report (unpublished): independent second check | 5dea00a798d7 | NEEDS ATTENTION; sources 10/10 confirmed | e8fa25488eff0519 |
+| 2026-11-05 | Reviewed | Report (unpublished): independent second check | 9b4818e9f173 | ON HOLD; sources 497/3100 confirmed | 15f69ff40392d9cd |
+| 2026-11-05 | Reviewed | Report (unpublished): independent second check | e4736fd1fcb1 | NEEDS ATTENTION; sources 151/153 confirmed | 011b966da451f43c |
+| 2026-11-06 | Reviewed | Report (unpublished): independent second check | 2a8f3543cc95 | ON HOLD; sources 354/564 confirmed | ee11d4164c89738e |
+| 2026-11-06 | Reviewed | Report (unpublished): independent second check | cbdf235bc9ec | ON HOLD; sources 411/3494 confirmed | c918e0c65b080e81 |
+| 2026-11-06 | Reviewed | Report (unpublished): independent second check | e342283f9953 | BLOCKED; sources 154/173 confirmed | a4e81d8fc51f9903 |
+| 2026-11-07 | Reviewed | Report (unpublished): independent second check | 59f75ea75093 | NEEDS ATTENTION; sources 42/42 confirmed | a589a4748ced0516 |
+| 2026-11-13 | Reviewed | Report (unpublished): independent second check | b90157ad4dcb | NEEDS ATTENTION; sources 155/157 confirmed | 1937a170d0022e89 |
+| 2026-11-17 | Reviewed | Report (unpublished): independent second check | 1a3d22dd4448 | ON HOLD; sources 356/566 confirmed | 83962b5c9d1d658e |
+| 2026-11-25 | Reviewed | Report (unpublished): independent second check | 8075b88d63a9 | NEEDS ATTENTION; sources 32/32 confirmed | ed33449669ee223b |
+| 2026-11-25 | Reviewed | Report (unpublished): independent second check | 84193615107c | ON HOLD; sources 424/3507 confirmed | 5533f048978c02bc |
+| 2026-11-27 | Reviewed | Report (unpublished): independent second check | 66d787fbad41 | NEEDS ATTENTION; sources 164/167 confirmed | af0c522e0158206c |
+| 2026-12-01 | Reviewed | Report (unpublished): independent second check | b622e79cf53a | ON HOLD; sources 160/195 confirmed | c34c8384f9f54cc0 |
